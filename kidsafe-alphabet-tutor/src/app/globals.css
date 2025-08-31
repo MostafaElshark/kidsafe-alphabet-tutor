@@ -1,0 +1,18 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/*
+ * Global styles for the KidSafe Alphabet Tutor.  You can add any custom
+ * styles here or extend Tailwind's utility classes.  The body element's
+ * background is set in page.tsx via a gradient, so this file contains
+ * only a minimal baseline.
+ */
+
+html,
+body {
+  padding: 0;
+  margin: 0;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto,
+    Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
